@@ -14,13 +14,13 @@
 
 ---
 
-> **Operational network visibility and profile-based DNS access control for the Cyber Operations Center Engineering Program.**
+> **Network visibility and profile-based DNS access control, originally developed under COC and planned for modernization under DARKSTAR.**
 
-NET-WATCH began as a family screen-time project and evolved into an integrated network operations platform. The maintained v3.1 deployment combines real device discovery, device inventory, access schedules, daily budgets, Pi-hole group policy, and Wazuh security visibility in one dashboard.
+NET-WATCH began as a family screen-time project and evolved into an integrated network operations platform. The historical v3.1 deployment combines real device discovery, device inventory, access schedules, daily budgets, Pi-hole group policy, and Wazuh security visibility in one dashboard.
 
 ## Project status
 
-**Historical Phase 6 implementation.** The recorded deployment was validated with real devices and access profiles. Current service operation and maintenance status have not been revalidated under DARKSTAR. Any reuse will be assessed under DARKSTAR-LABS and DARKSTAR-NET.
+**Historical Phase 6 implementation.** The recorded deployment was validated with real devices and access profiles. Current service operation and maintenance status have not been revalidated under DARKSTAR. Modernization and redeployment are planned under DARKSTAR-LABS and DARKSTAR-NET. A new name is pending approval; AUTO-01 integration will be assessed without duplicating existing services. See [modernization review](MODERNIZATION.md) before installing.
 
 NET-WATCH is also documented as [Phase 6 of the Cyber Operations Center Engineering Program](https://github.com/scott-renny/cyber-operations-center-engineering-program/tree/main/phases/phase-06-netwatch).
 
@@ -109,7 +109,7 @@ Requirements:
 - a reachable local network interface
 - optional Pi-hole v6 and Wazuh deployments
 
-Clone the repository and run the installer:
+Historical installation procedure (not approved for redeployment until the modernization gates pass):
 
 ```bash
 git clone https://github.com/scott-renny/netwatch.git
@@ -163,7 +163,7 @@ ACCESS_LOG_MAX_RECORDS=5000
 
 Use one occurrence of each setting. Do not place real passwords, tokens, addresses, device identifiers, or private certificate data in public documentation.
 
-Authentication may be disabled temporarily on a trusted management network, but it must be enabled before the dashboard is reachable from less-trusted segments.
+For redeployment, authentication and private HTTPS are mandatory; do not expose the dashboard publicly.
 
 ## Verification
 
