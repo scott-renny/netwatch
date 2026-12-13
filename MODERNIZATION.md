@@ -1,6 +1,6 @@
 # DARKSTAR modernization review
 
-2026-12-13 — planned modernization and redeployment; replacement name pending owner approval. Historical v3.1/3.1.1 evidence is not current operational assurance.
+2026-12-13 — planned modernization and redeployment; successor approved as DARKSTAR-NOSTROMO in a separate repository. Historical v3.1/3.1.1 evidence is not current operational assurance.
 
 ## Findings and acceptance gates
 
@@ -18,7 +18,7 @@
 
 ## Integration
 
-DARKSTAR-NET owns network boundaries and authorized discovery scope. NET-WATCH retains household profiles and visibility. Evaluate AUTO-01 for repeatable deployment and health checks, not a second scheduler or dashboard. Host placement and new name remain undecided. Use FOSS dependencies; verify licenses before selection. Keep operational data and secrets outside public Git.
+DARKSTAR-NET owns network boundaries and authorized discovery scope. NET-WATCH retains household profiles and visibility. Evaluate AUTO-01 for repeatable deployment and health checks, not a second scheduler or dashboard. Host placement remains undecided. Further remediation and validation belong in [DARKSTAR-NOSTROMO](https://github.com/scott-renny/darkstar-nostromo). Use FOSS dependencies; verify licenses before selection. Keep operational data and secrets outside public Git.
 
 ## Acceptance
 
