@@ -14,13 +14,13 @@
 
 ---
 
-> **Network visibility and profile-based DNS access control, originally developed under COC and planned for modernization under DARKSTAR.**
+> **Network visibility and profile-based DNS access control, originally developed under COC and preserved as the historical predecessor to DARKSTAR-NOSTROMO.**
 
 NET-WATCH began as a family screen-time project and evolved into an integrated network operations platform. The historical v3.1 deployment combines real device discovery, device inventory, access schedules, daily budgets, Pi-hole group policy, and Wazuh security visibility in one dashboard.
 
 ## Project status
 
-**Historical Phase 6 implementation.** The recorded deployment was validated with real devices and access profiles. Current service operation and maintenance status have not been revalidated under DARKSTAR. Modernization and redeployment are planned under DARKSTAR-LABS and DARKSTAR-NET. A new name is pending approval; AUTO-01 integration will be assessed without duplicating existing services. See [modernization review](MODERNIZATION.md) before installing.
+**Historical Phase 6 implementation.** The recorded deployment was validated with real devices and access profiles. Current service operation and maintenance status have not been revalidated under DARKSTAR. New development and redeployment planning continue in [DARKSTAR-NOSTROMO](https://github.com/scott-renny/darkstar-nostromo), a separate repository. This repository preserves the original source, releases, documentation and commit history. See [modernization review](MODERNIZATION.md) for the historical review; do not deploy this legacy edition as the successor.
 
 NET-WATCH is also documented as [Phase 6 of the Cyber Operations Center Engineering Program](https://github.com/scott-renny/cyber-operations-center-engineering-program/tree/main/phases/phase-06-netwatch).
 
