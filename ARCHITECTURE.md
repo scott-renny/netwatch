@@ -2,6 +2,8 @@
 
 NET-WATCH is a Flask API and single-page dashboard that combines network discovery, per-profile access policy and security visibility. It runs as a hardened systemd service behind a private reverse proxy. This document describes how the pieces fit together; installation and operation are in the [README](README.md).
 
+The following describes the historical architecture, not an approved DARKSTAR deployment. See [modernization review](MODERNIZATION.md) for required changes.
+
 ## System context
 
 ```mermaid
